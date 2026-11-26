@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مكتبات وسنتر جوجل | Google Libraries & Center</title>
+<meta name="description" content="مكتبات وسنتر جوجل - كل مستلزمات الدراسة والأدوات المكتبية والخدمات الطلابية في مكان واحد.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--violet:#6C2BD9;--violet-deep:#4A1BA8;--blue-royal:#1E3AE0;--cyan:#00D4E0;--lemon:#FFE24A;--off-white:#F7F5FF;--ink:#171233;--ink-soft:#5A5475;--line:#EAE6FA;--grad-main:linear-gradient(135deg,#6C2BD9 0%,#1E3AE0 55%,#00D4E0 100%);--grad-warm:linear-gradient(135deg,#FFE24A 0%,#FFC93C 100%);--r-md:16px;--r-lg:24px;--r-xl:32px;--container:1240px;--header-h:74px}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:'Cairo',system-ui,sans-serif;background:var(--off-white);color:var(--ink);line-height:1.7;overflow-x:hidden}img{max-width:100%;display:block}a{text-decoration:none;color:inherit}button,input,select,textarea{font-family:inherit}.container{width:100%;max-width:var(--container);margin:auto;padding-inline:20px}
+.site-header{position:sticky;top:0;z-index:900;height:var(--header-h);background:rgba(255,255,255,.9);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.header-inner{display:flex;align-items:center;gap:18px;height:100%}.brand{display:flex;align-items:center;gap:10px}.brand-logo{width:44px;height:44px;border-radius:14px;background:var(--grad-main);display:grid;place-items:center;color:#fff;font-weight:900;font-size:20px}.brand-text b{display:block;font-size:17px}.brand-text span{display:block;font-size:10.5px;color:var(--ink-soft)}.nav{display:flex;gap:4px;margin-inline-start:12px}.nav a{padding:9px 14px;border-radius:12px;font-size:14.5px;font-weight:600;color:var(--ink-soft)}.nav a:hover,.nav a.active{color:var(--violet);background:rgba(108,43,217,.07)}.header-actions{margin-inline-start:auto;display:flex;gap:8px}.icon-btn{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:#fff;border:1px solid var(--line);cursor:pointer;position:relative}.cart-badge{position:absolute;top:-5px;inset-inline-end:-5px;min-width:21px;height:21px;border-radius:20px;background:var(--grad-warm);font-size:11.5px;font-weight:900;display:none;place-items:center;border:2px solid #fff}.cart-badge.show{display:grid}
+.search-wrap{position:relative;flex:1;max-width:420px}.search-wrap input{width:100%;height:44px;border-radius:13px;border:1px solid var(--line);padding:0 16px;font-size:14px}.search-results{position:absolute;top:calc(100% + 8px);inset-inline:0;background:#fff;border-radius:var(--r-md);border:1px solid var(--line);max-height:380px;overflow:auto;display:none;z-index:50}.search-results.open{display:block}.sr-item{display:flex;gap:12px;padding:10px 14px;cursor:pointer}.sr-item:hover{background:#F7F5FF}.sr-thumb{width:44px;height:44px;border-radius:10px;background:#F7F5FF;display:grid;place-items:center}.sr-meta b{display:block}.sr-meta span{color:var(--ink-soft);font-size:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 26px;border-radius:14px;font-weight:800;font-size:15px;border:2px solid transparent;cursor:pointer}.btn-primary{background:var(--grad-main);color:#fff}.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}.btn-yellow{background:var(--grad-warm);color:var(--ink)}.btn-block{width:100%}.btn-sm{padding:9px 16px;font-size:13.5px}
+.hero{position:relative;padding:70px 0 90px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);padding:8px 16px;border-radius:40px;font-size:13px;font-weight:700;color:var(--violet);margin-bottom:22px}.hero h1{font-size:clamp(34px,4.6vw,58px);line-height:1.15;font-weight:900;margin-bottom:20px}.grad{background:var(--grad-main);-webkit-background-clip:text;color:transparent}.hero p{font-size:17px;color:var(--ink-soft);max-width:520px;margin-bottom:32px}.hero-cta{display:flex;gap:14px}.hero-stats{display:flex;gap:34px;margin-top:44px}.hero-stat b{display:block;font-size:26px;color:var(--violet)}.hero-stat span{font-size:13px;color:var(--ink-soft)}.hero-visual{height:460px;display:grid;place-items:center}.hero-main-art{width:78%;max-width:380px;aspect-ratio:1;border-radius:36px;background:var(--grad-main);display:grid;place-items:center;font-size:130px;color:#fff}
+.section{padding:70px 0}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:38px}.section-title{font-size:clamp(24px,3vw,34px);font-weight:900}.accent{color:var(--violet)}.section-sub{color:var(--ink-soft);margin-top:6px}.section-link{color:var(--violet);font-weight:800}
+.cat-strip{display:flex;gap:12px;overflow-x:auto;padding:6px 4px 18px}.cat-chip{display:flex;align-items:center;gap:10px;padding:12px 20px;border-radius:16px;background:#fff;border:1px solid var(--line);font-weight:700;font-size:14px;white-space:nowrap;cursor:pointer}.cat-chip:hover,.cat-chip.active{background:var(--grad-main);color:#fff}.cat-chip small{opacity:.7}
+.products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}.product-card{background:#fff;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);transition:.3s}.product-card:hover{transform:translateY(-6px);box-shadow:0 22px 60px rgba(108,43,217,.18)}.pc-img-wrap{position:relative;aspect-ratio:1/.95;background:#EEF3FF;overflow:hidden}.pc-img{width:100%;height:100%;object-fit:cover}.pc-badge{position:absolute;top:12px;inset-inline-start:12px;background:var(--grad-warm);padding:5px 11px;border-radius:20px;font-size:11px;font-weight:900}.pc-quick{position:absolute;top:12px;inset-inline-end:12px;width:36px;height:36px;border-radius:11px;background:#fff;cursor:pointer}.pc-body{padding:16px}.pc-code{font-size:11.5px;color:var(--ink-soft)}.pc-name{font-size:14.5px;font-weight:800;line-height:1.4;min-height:2.8em}.pc-foot{display:flex;gap:8px;margin-top:12px}.pc-add{flex:1;padding:10px;border-radius:11px;background:var(--grad-main);color:#fff;font-weight:800;border:0;cursor:pointer}.pc-view{width:42px;height:42px;border-radius:11px;border:1px solid var(--line);cursor:pointer}.ph-img{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:linear-gradient(135deg,#EDE7FF,#DCD2FF);padding:14px}.ph-emo{font-size:44px}.ph-name{font-size:11.5px;font-weight:800;color:var(--ink-soft)}
+.shop-layout{display:grid;grid-template-columns:270px 1fr;gap:28px}.filters{background:#fff;border-radius:var(--r-lg);border:1px solid var(--line);padding:22px}.filter-title{font-size:13px;font-weight:900;color:var(--ink-soft);margin-bottom:12px}.filter-list{display:flex;flex-direction:column;gap:4px}.filter-opt{display:flex;align-items:center;gap:9px;padding:8px 10px;border-radius:9px;font-size:13.5px;font-weight:700;color:var(--ink-soft);cursor:pointer}.filter-opt input{accent-color:var(--violet)}.filter-opt .cnt{margin-inline-start:auto}.shop-toolbar{display:flex;align-items:center;gap:14px;margin-bottom:22px}.sort-select{height:42px;border-radius:11px;border:1px solid var(--line);padding:0 14px;margin-inline-start:auto}.empty-state{text-align:center;padding:70px 20px;color:var(--ink-soft)}
+.modal-overlay{position:fixed;inset:0;background:rgba(23,18,51,.55);z-index:1000;display:none;align-items:center;justify-content:center;padding:20px}.modal-overlay.open{display:flex}.modal{background:#fff;border-radius:var(--r-xl);max-width:860px;width:100%;max-height:90vh;overflow:auto;position:relative}.modal-close{position:absolute;top:16px;inset-inline-end:16px;width:40px;height:40px;border-radius:12px;background:#fff;z-index:2;cursor:pointer}.modal-grid{display:grid;grid-template-columns:1fr 1fr}.modal-img{background:#EEF3FF;min-height:300px}.modal-body{padding:34px}.qty-row{display:flex;gap:14px;margin:20px 0}.qty-ctrl{display:flex;border:1px solid var(--line);border-radius:12px}.qty-ctrl button{width:40px;height:42px}.qty-ctrl span{width:46px;display:grid;place-items:center}
+.cart-overlay{position:fixed;inset:0;background:rgba(23,18,51,.5);z-index:1100;display:none}.cart-overlay.open{display:block}.cart-drawer{position:fixed;top:0;left:0;height:100%;width:420px;max-width:92vw;background:#fff;z-index:1200;transform:translateX(-100%);transition:.35s;display:flex;flex-direction:column}.cart-drawer.open{transform:translateX(0)}.cart-head{display:flex;justify-content:space-between;padding:22px;border-bottom:1px solid var(--line)}.cart-items{flex:1;overflow:auto;padding:18px 22px}.cart-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line)}.ci-meta{flex:1}.ci-meta b{display:block}.ci-bottom{display:flex;justify-content:space-between;margin-top:8px}.ci-qty{display:flex;border:1px solid var(--line);border-radius:9px}.ci-qty button{width:30px}.ci-qty span{width:34px;text-align:center}.ci-remove{color:#F04438}.cart-foot{padding:20px 22px;border-top:1px solid var(--line)}.cart-note{text-align:center;font-size:12.5px;color:var(--ink-soft);margin-bottom:14px}.cart-empty{text-align:center;padding:60px 20px;color:var(--ink-soft)}
+.checkout-modal .modal{max-width:720px}.checkout-head{padding:26px 30px 0}.checkout-form{padding:22px 30px 30px;display:flex;flex-direction:column;gap:16px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field input{height:46px;border:1px solid var(--line);border-radius:11px;padding:0 14px}.delivery-toggle{display:flex;gap:10px;grid-column:1/-1}.delivery-opt{flex:1;padding:16px;border:2px solid var(--line);border-radius:13px;text-align:center;font-weight:800}.delivery-opt input{display:none}.delivery-opt:has(input:checked){border-color:var(--violet)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}.service-card{background:#fff;border-radius:var(--r-lg);padding:28px;border:1px solid var(--line)}.service-icon{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-size:26px;background:var(--grad-main);color:#fff}.service-card h3{margin:16px 0 8px}.service-card p{color:var(--ink-soft);font-size:13.5px}.branches-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}.branch-card{background:#fff;border-radius:var(--r-lg);border:1px solid var(--line);padding:26px}.b-name{font-size:18px;font-weight:900;margin-bottom:14px}.branch-actions{display:flex;gap:8px}.branch-actions .btn{flex:1;padding:10px;font-size:12.5px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}.about-visual{aspect-ratio:1/.9;border-radius:var(--r-xl);background:var(--grad-main);display:grid;place-items:center;font-size:120px}.about-content h2{font-size:36px;margin-bottom:18px}.about-content p{color:var(--ink-soft);margin-bottom:14px}.cta-section{padding-bottom:70px}.cta-box{background:var(--grad-main);border-radius:var(--r-xl);padding:60px 40px;text-align:center;color:#fff}.cta-box h2{font-size:40px}.cta-box p{margin:14px auto 30px}
+.site-footer{background:var(--ink);color:#fff;padding:60px 0 0}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px;padding-bottom:44px}.footer-col h4{color:var(--lemon);margin-bottom:16px}.footer-col a,.footer-col p{display:block;color:rgba(255,255,255,.65);font-size:13.5px;margin-bottom:9px}.footer-social{display:flex;gap:9px;margin-top:16px}.footer-social a{width:40px;height:40px;border-radius:11px;background:rgba(255,255,255,.08);display:grid;place-items:center}.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding:20px;text-align:center;color:rgba(255,255,255,.5)}
+.toast-wrap{position:fixed;bottom:24px;inset-inline-start:24px;z-index:2000}.toast{background:#12B76A;color:#fff;padding:14px 20px;border-radius:13px;margin-top:10px}.toast.error{background:#F04438}
+@media(max-width:1024px){.hero-grid{grid-template-columns:1fr}.hero-visual{height:360px}.shop-layout{grid-template-columns:1fr}.filters{display:none}.footer-grid{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr}}@media(max-width:640px){.nav,.search-wrap{display:none}.hero h1{font-size:32px}.hero-grid{gap:20px}.hero-stats{gap:20px}.hero-cta{flex-wrap:wrap}.products-grid{grid-template-columns:repeat(2,1fr);gap:12px}.modal-grid{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.branches-grid{grid-template-columns:1fr}.brand-text span{display:none}}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="container header-inner"><a href="#home" class="brand"><div class="brand-logo">G</div><div class="brand-text"><b>مكتبات جوجل</b><span>Google Libraries & Center</span></div></a><nav class="nav"><a class="active" href="#home">الرئيسية</a><a href="#shop">المتجر</a><a href="#services">خدماتنا</a><a href="#branches">الفروع</a><a href="#about">من نحن</a></nav><div class="search-wrap"><input id="searchInput" type="search" placeholder="ابحث بالاسم أو الكود..."><div class="search-results" id="searchResults"></div></div><div class="header-actions"><button class="icon-btn" id="cartBtn">🛒<span class="cart-badge" id="cartBadge">0</span></button></div></div></header>
+<section class="hero" id="home"><div class="container hero-grid"><div><div class="hero-eyebrow">مستلزمات الدراسة والخدمات الطلابية</div><h1>كل اللي هتحتاجه<br>لدراستك.. <span class="grad">هتلاقيه عند جوجل!</span></h1><p>من أول قلم رصاص لحد تجهيز شنطة المدرسة كاملة، والطباعة والخدمات المكتبية — إحنا معاك خطوة بخطوة.</p><div class="hero-cta"><a href="#shop" class="btn btn-primary">تسوّق الآن 🛍️</a><a href="#services" class="btn btn-ghost">اكتشف خدماتنا →</a></div><div class="hero-stats"><div class="hero-stat"><b>+200</b><span>منتج متوفّر</span></div><div class="hero-stat"><b>10+</b><span>فئة رئيسية</span></div><div class="hero-stat"><b>100%</b><span>خدمة سريعة</span></div></div></div><div class="hero-visual"><div class="hero-main-art">📚</div></div></div></section>
+<section class="section"><div class="container"><div class="section-head"><div><h2 class="section-title">تسوّق حسب <span class="accent">الفئة</span></h2><p class="section-sub">اختار اللي محتاجه وابدأ التسوّق بسهولة.</p></div></div><div class="cat-strip" id="catStrip"></div></div></section>
+<section class="section" id="shop" style="background:#fff"><div class="container"><div class="section-head"><div><h2 class="section-title">كل <span class="accent">المنتجات</span></h2><p class="section-sub">ابحث، فلتر، وأضف للسلة في ثواني.</p></div></div><div class="shop-layout"><aside class="filters"><div class="filter-title">الفئات</div><div class="filter-list" id="filterCats"></div></aside><div><div class="shop-toolbar"><span id="resCount"></span><select class="sort-select" id="sortSelect"><option value="default">الترتيب: الافتراضي</option><option value="name-asc">الاسم: أ - ي</option><option value="name-desc">الاسم: ي - أ</option><option value="code-asc">الكود: تصاعدي</option></select></div><div class="products-grid" id="shopGrid"></div></div></div></div></section>
+<section class="section" id="services"><div class="container"><div class="section-head"><h2 class="section-title">خدمات <span class="accent">مكتبات جوجل</span></h2></div><div class="services-grid"><div class="service-card"><div class="service-icon">🖨️</div><h3>خدمات الطباعة</h3><p>طباعة أبيض وأسود وملونة بجودة عالية.</p></div><div class="service-card"><div class="service-icon">📄</div><h3>تصوير المستندات</h3><p>تصوير وتغليف المستندات والملفات بسرعة.</p></div><div class="service-card"><div class="service-icon">💻</div><h3>تنسيق Word وPowerPoint</h3><p>تنسيق الأبحاث والعروض التقديمية بشكل أكاديمي.</p></div><div class="service-card"><div class="service-icon">📝</div><h3>كتابة وتنسيق الأبحاث</h3><p>مساعدة الطلاب في كتابة وتنسيق الأبحاث والواجبات.</p></div><div class="service-card"><div class="service-icon">🌐</div><h3>الخدمات الإلكترونية</h3><p>إنترنت وطباعة إلكترونية وخدمات تسجيل وتقديم.</p></div><div class="service-card"><div class="service-icon">🎓</div><h3>خدمات الطلاب</h3><p>كل ما يحتاجه الطالب في مكان واحد.</p></div></div></div></section>
+<section class="section" id="branches" style="background:#fff"><div class="container"><div class="section-head"><h2 class="section-title">فروع <span class="accent">مكتبات جوجل</span></h2></div><div class="branches-grid" id="branchesGrid"></div></div></section>
+<section class="section" id="about"><div class="container about-grid"><div class="about-visual">📖</div><div class="about-content"><h2>مين إحنا؟ <span class="accent">مكتبات جوجل</span></h2><p>مكتبات وسنتر جوجل هو مكانك الأول لكل مستلزمات الدراسة والأدوات المكتبية والخدمات الطلابية.</p><p>هدفنا إننا نخلي رحلتك الدراسية أسهل وأسرع وأمتع، بمنتجات أصلية وخدمة مميزة.</p></div></div></section>
+<section class="cta-section"><div class="container"><div class="cta-box"><h2>جاهز تجهّز شنطتك؟</h2><p>ابدأ التسوّق دلوقتي واستفيد من منتجاتنا وخدماتنا المميزة.</p><a href="#shop" class="btn btn-yellow">تسوّق الآن 🛍️</a></div></div></section>
+<footer class="site-footer"><div class="container"><div class="footer-grid"><div><b>مكتبات وسنتر جوجل</b><p style="color:rgba(255,255,255,.65)">كل مستلزمات الدراسة والأدوات المكتبية والخدمات الطلابية في مكان واحد.</p><div class="footer-social"><a href="https://www.facebook.com/gogleprint1675/" target="_blank">f</a><a href="https://www.instagram.com/_google_center/" target="_blank">◉</a><a href="https://t.me/gocen100ter" target="_blank">✈️</a><a href="https://www.tiktok.com/@center_library_google?_r=1" target="_blank">♪</a></div></div><div class="footer-col"><h4>روابط سريعة</h4><a href="#home">الرئيسية</a><a href="#shop">المتجر</a><a href="#services">خدماتنا</a><a href="#branches">الفروع</a></div><div class="footer-col"><h4>تواصل معنا</h4><a href="tel:+201155221675">📞 +201155221675</a><a href="mailto:cen100ter@gmail.com">✉️ cen100ter@gmail.com</a></div></div><div class="footer-bottom">© <span id="year"></span> مكتبات وسنتر جوجل — جميع الحقوق محفوظة.</div></div></footer>
+<div class="cart-overlay" id="cartOverlay"></div><aside class="cart-drawer" id="cartDrawer"><div class="cart-head"><h3>🛒 سلة المشتريات</h3><button id="cartClose">✕</button></div><div class="cart-items" id="cartItems"></div><div class="cart-foot"><div class="cart-note">الأسعار تُحدد عند التواصل عبر واتساب</div><button class="btn btn-primary btn-block" id="checkoutBtn">إتمام الطلب عبر واتساب 📱</button></div></aside>
+<div class="modal-overlay" id="productModal"><div class="modal"><button class="modal-close" id="productModalClose">✕</button><div id="productModalBody"></div></div></div>
+<div class="modal-overlay checkout-modal" id="checkoutModal"><div class="modal"><button class="modal-close" id="checkoutClose">✕</button><div class="checkout-head"><h2>إتمام الطلب</h2></div><form class="checkout-form" id="checkoutForm"><div class="form-grid"><div class="field"><label>الاسم *</label><input name="name" required></div><div class="field"><label>رقم الهاتف *</label><input name="phone" required></div><div class="field full"><label>العنوان *</label><input name="address" required></div><div class="field"><label>المنطقة</label><input name="area"></div><div class="field"><label>ملاحظات</label><input name="notes"></div><div class="delivery-toggle"><label class="delivery-opt"><input type="radio" name="delivery" value="pickup" checked> 🏪 استلام من الفرع</label><label class="delivery-opt"><input type="radio" name="delivery" value="delivery"> 🚚 توصيل</label></div></div><button class="btn btn-primary btn-block" type="submit">إرسال الطلب عبر واتساب 📱</button></form></div></div>
+<div class="toast-wrap" id="toastWrap"></div>
+<script>
+const CONFIG={whatsapp:"https://api.whatsapp.com/message/FRJDW3RJO5EUP1?autoload=1&app_absent=0",branches:[{name:"الفرع الأول - أول جمال",address:"أول جمال - سنتر ومكتبة جوجل",phone:"+201155221675",map:"https://maps.google.com/?q=30.1461316,31.3965343"},{name:"الفرع الثاني - قباء",address:"فرع قباء - سنتر ومكتبة جوجل",phone:"+201155221675",map:"https://maps.google.com/?q=30.141887,31.3849946"}]};
+const META={pens:["أقلام","✏️"],colors:["ألوان","🎨"],notebooks:["كشاكيل ونوت","📒"],files:["ملفات وفايلات","📁"],paper:["ورق","📄"],office_supplies:["أدوات مكتبية","📎"],printing_forms:["نماذج ومطبوعات","🖨️"],books:["كتب تعليمية","📚"],envelopes:["ظروف","✉️"],art_supplies:["أدوات فنية","🖌️"]};
+const RAW=`989|جلاد كشكول ديزنى|notebooks
+1000|روتو ليكود|pens
+1002|روتو ربيد فلو|pens
+1003|روتو جلاس|pens
+1004|روتو ايزي فلو|pens
+1005|روتو جي بلاس|pens
+1006|قلم ماى تيك|pens
+1007|قلم فرنساوي|pens
+1008|قلم بريما فرصة|pens
+1009|قلم بريما برونزو|pens
+1010|قلم بريما فورما|pens
+1011|قلم بريما سولو|pens
+1013|قلم برافو 100|pens
+1014|قلم برافو 200|pens
+1015|قلم فبركاسل جاف|pens
+1016|قلم بيج بوس|pens
+1017|قلم اكزام G388|pens
+1018|قلم حبر|pens
+1019|قلم بوس G518|pens
+1020|قلم روتو ماركر|pens
+1021|قلم وايت بورد روتو|pens
+1023|قلم رصاص 5ج|pens
+1027|قلم رصاص فبركاسل اصل|pens
+1032|قلم جاف 4 لون|pens
+1033|قلم رصاص مش بيخلص|pens
+1037|قلم بريما جنتا|pens
+400|ورق طباعة 70 جرام A4|paper
+401|ورق طباعة 80 جرام A4|paper
+402|ورق طباعة 70 جرام A3|paper
+403|ورق طباعة 80 جرام A3|paper
+417|معلم القراءة الجزء الاول|books
+420|كتاب نور البيان انجليزى|books
+421|كتاب نور البيان رياضة|books
+422|عم - تبارك - قد سمع|books
+424|ربع يس|books
+425|قص ولزق كبر|art_supplies
+426|قص ولزق صغير|art_supplies
+427|دفتر مكربن 11.5*16.3|notebooks
+432|دفتر اصل 16.5*23|notebooks
+433|ايصال امانة|printing_forms
+435|ايصال استلام نقدية|printing_forms
+436|عقد ايجار|printing_forms
+441|ظرف صغير كارت|envelopes
+442|ظرف مربع C6|envelopes
+443|ظرف مستطيل DL|envelopes
+444|ظرف A5|envelopes
+445|ظرف A4|envelopes
+446|ظرف A3|envelopes
+448|ورق فلوسكاب مفرد|paper
+449|ورق فلوسكاب مجوز|paper
+450|فوم جلتر لاصق A4|art_supplies
+451|فوم مط عادي A4|art_supplies
+453|شهادة تقدير عادية|printing_forms
+454|نوتة أرابيسك صغير|notebooks
+455|نوتة أرابيسك وسط|notebooks
+456|نوتة أرابيسك كبير|notebooks
+462|نوته هارد كافر 160 ورقة|notebooks
+463|استيك نوت 3*4|office_supplies
+464|استيك نوت مسطر صغير|office_supplies
+469|استيك نوت الوان|office_supplies
+481|كتاب نور البيان عربى|books
+482|اله حاسبة كاسيو اصلى|office_supplies
+494|ورق كلك|paper
+497|اجندة وسط|notebooks
+498|اجندة كبير|notebooks
+499|نوت A4 سلك|notebooks
+500|الوان فلوماستر 6 لون|colors
+502|الوان فلوماستر 24 لون|colors
+503|الوان جيلسي 6لون|colors
+506|الوان فبريكاسل 12 قصير|colors
+508|الوان فبريكاسل 24 لون|colors
+509|الوان فبريكاسل 36 طويل|colors
+510|الوان فبريكاسل 48 طويل|colors
+511|الوان شمع 6|colors
+512|الوان شمع 12|colors
+517|اللوان مياه دومز 6 لون|colors
+518|اللوان مياه دومز 12 لون|colors
+533|ألوان 12 برطمان دومز|colors
+534|ألوان 24 برطمان دومز|colors
+547|مقلمه ديزني 5564|office_supplies
+548|مقلمة ديزني 5573|office_supplies
+549|مقلمة ديزني 811|office_supplies
+551|مقلمة سوسته كبيرة|office_supplies
+552|مقلمة سوسته صغيرة|office_supplies
+580|براية 3*1 (GO 45)|office_supplies
+581|براية دومز خزان|office_supplies
+600|فايل حرف(U) مقاس(A4) خفيف|files
+601|فايل حرف(U) مقاس(A4) وسط|files
+602|فايل حرف(U) مقاس(A4) تقيل|files
+605|فايل سوستة A4|files
+607|فايل سوستة A3|files
+608|فايل مسطرة بلاستك صغير|files
+609|فايل مسطرة بلاستك كبير|files
+610|فايل كبسولة (A4) (5ج)|files
+616|فايل كبسولة A3|files
+617|فايل A4 تخريم كرتون|files
+618|فايل اكلاسير ماكنه 8سم|files
+621|هولدر 10|files
+622|هولدر 20|files
+6226401|نوته روما بقلم|notebooks
+6226403|أدوات هندسية شفاف|office_supplies
+6226404|آلة حاسبة 8825|office_supplies
+6226443|علبة قلم رصاص دومز|pens
+6226459|نوته سلك A6 علوى|notebooks
+6226467|قلم جاف دومز انكسترا|pens
+6226469|صلصال 5 صباع مستورد|art_supplies
+6226471|نوته برونز 882 وسط|notebooks
+6226478|اللوان مياه جواش برطمان 6 لون|colors
+6226480|ألوان 6 لون برطمان مينى|colors
+6226525|فايل بوكس|files
+6226533|ورق طباعة ملون 100 ورقة|paper
+6226564|نوته 5 مواد برافو 130|notebooks
+6226567|مناديل جيب|office_supplies
+6226570|علم مصر صغير|office_supplies`;
+const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)],norm=s=>(s||"").toLowerCase().trim();
+const PRODUCTS=RAW.split("\n").map(r=>{const[a,n,c]=r.split("|");return{code:a,name:n,category:c}});let state={category:"all",search:"",sort:"default",cart:JSON.parse(localStorage.getItem("google_cart")||"[]")};
+function card(p){const m=META[p.category]||["منتجات أخرى","📦"];return`<article class="product-card" data-code="${p.code}"><div class="pc-img-wrap"><div class="ph-img"><div class="ph-emo">${m[1]}</div><div class="ph-name">${p.name}</div></div><span class="pc-badge">${m[1]} ${m[0]}</span><button class="pc-quick" onclick="openProduct('${p.code}')">👁️</button></div><div class="pc-body"><div class="pc-code">كود: ${p.code}</div><h3 class="pc-name">${p.name}</h3><div class="pc-foot"><button class="pc-add" onclick="addToCart('${p.code}')">➕ أضف للسلة</button><button class="pc-view" onclick="openProduct('${p.code}')">→</button></div></div></article>`}
+function filtered(){let a=PRODUCTS.filter(p=>state.category==="all"||p.category===state.category);if(state.search)a=a.filter(p=>norm(p.name).includes(norm(state.search))||p.code.includes(state.search));if(state.sort==="name-asc")a.sort((x,y)=>x.name.localeCompare(y.name,"ar"));if(state.sort==="name-desc")a.sort((x,y)=>y.name.localeCompare(x.name,"ar"));if(state.sort==="code-asc")a.sort((x,y)=>x.code.localeCompare(y.code,"en",{numeric:true}));return a}
+function renderShop(){const a=filtered();$("#resCount").innerHTML=a.length?`عدد النتائج: <b>${a.length}</b>`:"";$("#shopGrid").innerHTML=a.length?a.map(card).join(""):`<div class="empty-state">لا توجد نتائج مطابقة</div>`}
+function buildCategories(){const counts={};PRODUCTS.forEach(p=>counts[p.category]=(counts[p.category]||0)+1);$("#catStrip").innerHTML=Object.entries(META).filter(([c])=>counts[c]).map(([c,m])=>`<button class="cat-chip" data-cat="${c}">${m[1]} ${m[0]} <small>${counts[c]}</small></button>`).join("");$("#filterCats").innerHTML=`<label class="filter-opt"><input type="radio" name="cat" value="all" checked> كل المنتجات</label>`+Object.entries(META).filter(([c])=>counts[c]).map(([c,m])=>`<label class="filter-opt"><input type="radio" name="cat" value="${c}"> ${m[1]} ${m[0]} <span class="cnt">${counts[c]}</span></label>`).join("")}
+function saveCart(){localStorage.setItem("google_cart",JSON.stringify(state.cart));updateBadge();renderCart()}function count(){return state.cart.reduce((n,i)=>n+i.qty,0)}function updateBadge(){const b=$("#cartBadge");b.textContent=count();b.classList.toggle("show",count()>0)}function addToCart(code,qty=1){const i=state.cart.find(x=>x.code===code);if(i)i.qty+=qty;else state.cart.push({code,qty});saveCart();toast("تمت الإضافة للسلة")}function qty(code,d){const i=state.cart.find(x=>x.code===code);if(!i)return;i.qty+=d;if(i.qty<=0)state.cart=state.cart.filter(x=>x.code!==code);saveCart()}function renderCart(){const box=$("#cartItems");if(!state.cart.length){box.innerHTML=`<div class="cart-empty">السلة فاضية 🛒</div>`;$("#cartFoot").style.display="none";return}$("#cartFoot").style.display="block";box.innerHTML=state.cart.map(i=>{const p=PRODUCTS.find(x=>x.code===i.code);return p?`<div class="cart-item"><div class="ci-meta"><b>${p.name}</b><small>كود: ${p.code}</small><div class="ci-bottom"><div class="ci-qty"><button onclick="qty('${i.code}',-1)">−</button><span>${i.qty}</span><button onclick="qty('${i.code}',1)">+</button></div><button class="ci-remove" onclick="removeCart('${i.code}')">حذف</button></div></div></div>`:""}).join("")}function removeCart(code){state.cart=state.cart.filter(i=>i.code!==code);saveCart()}
+function openCart(){ $("#cartDrawer").classList.add("open");$("#cartOverlay").classList.add("open") }function closeCart(){ $("#cartDrawer").classList.remove("open");$("#cartOverlay").classList.remove("open") }function openProduct(code){const p=PRODUCTS.find(x=>x.code===code);if(!p)return;$("#productModalBody").innerHTML=`<div class="modal-grid"><div class="modal-img"><div class="ph-img" style="height:100%"><div class="ph-emo">${META[p.category]?.[1]||"📦"}</div></div></div><div class="modal-body"><div class="pc-code">كود: ${p.code}</div><h2>${p.name}</h2><p style="color:#5A5475;margin-top:10px">السعر يُحدد عند التواصل عبر واتساب</p><div class="qty-row"><div class="qty-ctrl"><button onclick="changeModal(-1)">−</button><span id="modalQty">1</span><button onclick="changeModal(1)">+</button></div><button class="btn btn-primary" onclick="addModal('${p.code}')">أضف للسلة</button></div></div></div>`;$("#productModal").classList.add("open")}let modalQty=1;function changeModal(d){modalQty=Math.max(1,modalQty+d);$("#modalQty").textContent=modalQty}function addModal(code){addToCart(code,modalQty);modalQty=1;$("#productModal").classList.remove("open")}
+function toast(msg,type="success"){const t=document.createElement("div");t.className="toast"+(type==="error"?" error":"");t.textContent=msg;$("#toastWrap").appendChild(t);setTimeout(()=>t.remove(),2600)}
+function checkout(){if(!state.cart.length)return toast("السلة فاضية", "error");closeCart();$("#checkoutModal").classList.add("open")}function submitCheckout(e){e.preventDefault();const d=Object.fromEntries(new FormData(e.target));let lines=["🛒 *طلب جديد من مكتبات جوجل*","",`👤 الاسم: ${d.name}`,`📞 الهاتف: ${d.phone}`,`📍 العنوان: ${d.address} ${d.area||""}`,d.notes?`📝 ملاحظات: ${d.notes}`:"",`🚚 الاستلام: ${d.delivery==="pickup"?"من الفرع":"توصيل"}","","📦 المنتجات:"];state.cart.forEach((i,n)=>{const p=PRODUCTS.find(x=>x.code===i.code);if(p)lines.push(`${n+1}. ${p.name} (كود: ${p.code}) × ${i.qty}`)});lines.push("","🔢 إجمالي العدد: "+count());window.open(CONFIG.whatsapp+"&text="+encodeURIComponent(lines.join("\n")),"_blank");state.cart=[];saveCart();$("#checkoutModal").classList.remove("open")}
+function init(){buildCategories();renderShop();updateBadge();renderCart();$("#branchesGrid").innerHTML=CONFIG.branches.map(b=>`<div class="branch-card"><div class="b-name">📍 ${b.name}</div><p>${b.address}</p><p>📞 ${b.phone}</p><div class="branch-actions"><a class="btn btn-ghost" href="${b.map}" target="_blank">الخريطة</a><a class="btn btn-primary" href="${CONFIG.whatsapp}" target="_blank">واتساب</a></div></div>`).join("");$("#year").textContent=new Date().getFullYear()}document.addEventListener("DOMContentLoaded",init);
+$("#catStrip")?.addEventListener("click",e=>{const b=e.target.closest("[data-cat]");if(!b)return;state.category=b.dataset.cat;renderShop();document.getElementById("shop").scrollIntoView({behavior:"smooth"})});$("#filterCats")?.addEventListener("change",e=>{if(e.target.name==="cat"){state.category=e.target.value;renderShop()}});$("#sortSelect")?.addEventListener("change",e=>{state.sort=e.target.value;renderShop()});$("#searchInput")?.addEventListener("input",e=>{state.search=e.target.value;renderShop();if(e.target.value){const found=filtered().slice(0,8);$("#searchResults").innerHTML=found.map(p=>`<div class="sr-item" onclick="openProduct('${p.code}')"><div class="sr-thumb">${META[p.category]?.[1]||"📦"}</div><div class="sr-meta"><b>${p.name}</b><span>كود: ${p.code}</span></div></div>`).join("");$("#searchResults").classList.add("open") }else $("#searchResults").classList.remove("open")});
+$("#cartBtn").addEventListener("click",openCart);$("#cartClose").addEventListener("click",closeCart);$("#cartOverlay").addEventListener("click",closeCart);$("#checkoutBtn").addEventListener("click",checkout);$("#checkoutForm").addEventListener("submit",submitCheckout);$("#checkoutClose").addEventListener("click",()=>$("#checkoutModal").classList.remove("open"));$("#productModalClose").addEventListener("click",()=>$("#productModal").classList.remove("open"));
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeCart();$("#productModal").classList.remove("open");$("#checkoutModal").classList.remove("open")}});
+</script>
+</body>
+</html>
